@@ -1,9 +1,14 @@
 ## Preparation
-
+To start:
+```bash
+cd /afs/cern.ch/work/l/lhcecld/run3_setup
+source setup_scrubbing_environment
+```
 For the use of recalculated data make sure that EOS is mounted.
 
 
 
+# Analysis and plotting scripts
 To plot heat loads vs time for one fill:
 ```python
 # From the logged data (arcs)
