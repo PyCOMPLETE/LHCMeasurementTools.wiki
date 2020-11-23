@@ -1,12 +1,18 @@
 ## Preparation
 
+For the use of recalculated data make sure that EOS is mounted.
+
 
 
 To plot heat loads vs time for one fill:
  - 
 ```python
-# From the logged data
+# From the logged data (arcs)
+run 016_heat_load_arcs_vs_SAMs.py 6740 --var Arcs
+# From recalculated data (arcs)
+run 016_heat_load_arcs_vs_SAMs.py 6740 --var Arcs --use-recalc --with_press_drop
+# From the logged data (special cell)
 run 016_heat_load_arcs_vs_SAMs.py 6740 --var special_HC_dipoles
-# From recalculated data
-
+# From recalculated data (special cell)
+run 016_heat_load_arcs_vs_SAMs.py 6740 --var special_HC_dipoles --use-recalc --with_press_drop
 ```
