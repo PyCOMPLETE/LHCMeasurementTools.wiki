@@ -19,6 +19,8 @@ run 016_heat_load_arcs_vs_SAMs.py 6740 --var Arcs --use-recalc --with_press_drop
 run 016_heat_load_arcs_vs_SAMs.py 6740 --var special_HC_dipoles
 # From recalculated data (special cell)
 run 016_heat_load_arcs_vs_SAMs.py 6740 --var special_HC_dipoles --use-recalc --with_press_drop
+# To see all the available options:
+run 016_heat_load_arcs_vs_SAMs.py --help
 ```
 
 To plot heat loads over a period:
