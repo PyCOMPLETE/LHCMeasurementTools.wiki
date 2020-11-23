@@ -8,7 +8,7 @@ For the use of recalculated data make sure that EOS is mounted.
 
 
 
-# Analysis and plotting scripts
+## Analysis and plotting scripts
 To plot heat loads vs time for one fill:
 ```python
 # From the logged data (arcs)
