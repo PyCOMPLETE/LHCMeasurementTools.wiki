@@ -15,6 +15,11 @@ To plot the emittances:
 run 005_plot_bsrt.py 6740 --highenergy
 ```
 
+To plot bunch length
+```python
+run 004_plot_bunch_lengths.py 6740 --highenergy
+```
+
 To plot heat loads vs time for one fill:
 ```python
 # From the logged data (arcs)
