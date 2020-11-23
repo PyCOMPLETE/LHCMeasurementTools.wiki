@@ -9,6 +9,12 @@ For the use of recalculated data make sure that EOS is mounted.
 
 
 ## Analysis and plotting scripts
+
+To plot the emittances:
+```python
+run 005_plot_bsrt.py 6740 --highenergy
+```
+
 To plot heat loads vs time for one fill:
 ```python
 # From the logged data (arcs)
