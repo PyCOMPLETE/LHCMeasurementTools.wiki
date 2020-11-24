@@ -3,12 +3,15 @@ To start:
 ```bash
 cd /afs/cern.ch/work/l/lhcecld/run3_setup
 source setup_scrubbing_environment
+ipython --pylab
 ```
 For the use of recalculated data make sure that EOS is mounted.
 
 
 
 ## Analysis and plotting scripts
+Scripts are in:
+```/afs/cern.ch/work/l/lhcecld/run3_setup/LHC_followup_analysis_scripts```
 
 To plot bunch intensities:
 run 003a_plot_fbct_traces.py 6740 --injection
@@ -66,5 +69,6 @@ run 016b_heat_load_vs_intensity.py 6740
 
 To plot cell-by-cell heat loads:
 ```python
-run 002b_bar_plot_per_sector_multiple_fills.py --at filln:6740!t_h:8.77!t_offs_h:8 filln:6740!t_h:9.5!t_offs_h:8. --max-hl-scale 160 --min-hl-scale 0
+run 002b_bar_plot_per_sector_multiple_fills.py --at filln:6740!t_h:8.77!t_offs_h:8 filln:6740!t_h:9.5!t_offs_h:8. 
+[CONTINUE] --max-hl-scale 160 --min-hl-scale 0
 ```
