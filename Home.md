@@ -6,21 +6,27 @@ The set of tools for the LHC e-cloud follow-up for Run 3 has been prepared in th
 The code is hosted on GitHub. Different functional blocks are in different packages:
 
 **Back-end library**
+
 https://github.com/PyCOMPLETE/LHCMeasurementTools/
 
-**Re-computation of heat load from cryogenics raw data**\n
+**Re-computation of heat load from cryogenics raw data**
+
 https://github.com/PyCOMPLETE/GasFlowHLCalculator
 
 **Cryogenics calibration data**
+
 https://github.com/PyCOMPLETE/LHCCryoHeatLoadCalibration
 
 **Heat loads from models**
+
 https://github.com/PyCOMPLETE/HeatLoadCalculators
 
 **Front-end scripts to download data**
+
 https://github.com/PyCOMPLETE/LHC_dowload_analysis_scripts
 
 **Front-end scripts to analyses and plots**
+
 https://github.com/PyCOMPLETE/LHC_followup_analysis_scripts
 
  
