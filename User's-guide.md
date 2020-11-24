@@ -18,6 +18,11 @@ To plot the emittances:
 run 005_plot_bsrt.py 6740 --highenergy
 ```
 
+To get losses colorplot:
+```python
+run 003b_plot_fbct_colormap.py 6740
+```
+
 To plot bunch length:
 ```python
 run 004_plot_bunch_lengths.py 6740 --highenergy
