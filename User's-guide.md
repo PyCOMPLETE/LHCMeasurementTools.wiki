@@ -70,6 +70,6 @@ run 016b_heat_load_vs_intensity.py 6740
 To plot cell-by-cell heat loads:
 ```python
 run 002b_bar_plot_per_sector_multiple_fills.py 
-[CONTINUE] --at filln:6740!t_h:8.77!t_offs_h:8 filln:6740!t_h:9.5!t_offs_h:8. 
-[CONTINUE] --max-hl-scale 160 --min-hl-scale 0
+[ON THE SAME LINE] --at filln:6740!t_h:8.77!t_offs_h:8 filln:6740!t_h:9.5!t_offs_h:8. 
+[ON THE SAME LINE] --max-hl-scale 160 --min-hl-scale 0
 ```
