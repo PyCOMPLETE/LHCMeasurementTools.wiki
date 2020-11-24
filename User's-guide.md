@@ -10,6 +10,9 @@ For the use of recalculated data make sure that EOS is mounted.
 
 ## Analysis and plotting scripts
 
+To plot bunch intensities:
+run 003a_plot_fbct_traces.py 6740 --injection
+
 To plot the emittances:
 ```python
 run 005_plot_bsrt.py 6740 --highenergy
