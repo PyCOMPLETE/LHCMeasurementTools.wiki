@@ -63,3 +63,8 @@ To plot heat loads vs average bunch intensity for one fill:
 # To see all the available options:
 run 016b_heat_load_vs_intensity.py 6740
 ```
+
+To plot cell-by-cell heat loads:
+```python
+run 002b_bar_plot_per_sector_multiple_fills.py --at filln:6740!t_h:8.77!t_offs_h:8 filln:6740!t_h:9.5!t_offs_h:8. --max-hl-scale 160 --min-hl-scale 0
+```
