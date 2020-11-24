@@ -8,7 +8,7 @@ The code is hosted on GitHub. Different functional blocks are in different packa
 **Back-end library**
 https://github.com/PyCOMPLETE/LHCMeasurementTools/
 
-**Re-computation of heat load from cryogenics raw data**
+**Re-computation of heat load from cryogenics raw data**\n
 https://github.com/PyCOMPLETE/GasFlowHLCalculator
 
 **Cryogenics calibration data**
