@@ -14,7 +14,9 @@ Scripts are in:
 ```/afs/cern.ch/work/l/lhcecld/run3_setup/LHC_followup_analysis_scripts```
 
 To plot bunch intensities:
+```python
 run 003a_plot_fbct_traces.py 6740 --injection
+```
 
 To plot the emittances:
 ```python
