@@ -15,10 +15,16 @@ To plot the emittances:
 run 005_plot_bsrt.py 6740 --highenergy
 ```
 
-To plot bunch length
+To plot bunch length:
 ```python
 run 004_plot_bunch_lengths.py 6740 --highenergy
 ```
+
+To plot the stable phase:
+```python
+run 006_plot_stable_phases.py 6740 --highenergy --obsbox
+```
+At the moment not working due to bug in pytimber (ticket open).
 
 To plot heat loads vs time for one fill:
 ```python
