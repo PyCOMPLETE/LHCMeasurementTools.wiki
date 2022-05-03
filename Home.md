@@ -24,7 +24,7 @@ https://github.com/PyCOMPLETE/HeatLoadCalculators
 
 **Front-end scripts to download data**
 
-https://github.com/PyCOMPLETE/LHC_dowload_analysis_scripts
+https://github.com/PyCOMPLETE/LHC_followup_dowload_scripts
 
 **Front-end scripts for analyses and plots**
 
